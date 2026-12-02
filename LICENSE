@@ -1,0 +1,54 @@
+CupTune Proprietary License — All Rights Reserved
+
+Copyright (c) 2026 MkdirCup. All rights reserved.
+
+1. OWNERSHIP
+   CupTune, including its source code, design system ("Liquid Glass"),
+   user interface, graphics, icons, logo, screenshots, text, and
+   documentation (together, the "Software"), is the exclusive property of
+   MkdirCup ("Owner"). No ownership rights are transferred to you.
+
+2. LIMITED PERMISSION
+   The source code is made publicly visible for viewing and personal,
+   non-commercial evaluation only. You may also use the hosted version of
+   CupTune made available by the Owner at https://cuptunees.vercel.app.
+   Any forking performed within GitHub is permitted solely to the extent
+   required by the GitHub Terms of Service.
+
+3. RESTRICTIONS
+   Without prior written permission from the Owner, you may NOT:
+   a. copy, reproduce, or reuse the Software or any substantial part of it
+      (including the design system, CSS, components, and layouts);
+   b. modify, adapt, translate, or create derivative works from it;
+   c. distribute, sublicense, sell, rent, lease, or publish it, in source
+      or compiled form;
+   d. host, deploy, or operate the Software or a derivative of it as a
+      service, website, or application, whether free or paid;
+   e. use the Software for any commercial purpose;
+   f. remove, alter, or obscure any copyright notice, credit, or
+      attribution to the Owner;
+   g. use the name "CupTune", the logo, or related branding in a way that
+      suggests affiliation with or endorsement by the Owner.
+
+4. THIRD-PARTY COMPONENTS
+   The Software relies on third-party libraries, APIs, and services
+   (including Next.js, React, Tailwind CSS, Zustand, Lucide, LRCLIB,
+   Spotify, and YouTube). Those components remain subject to their own
+   licenses and terms, and are not covered by this license.
+
+5. TERMINATION
+   Any use in violation of this license automatically terminates the
+   permission granted in Section 2. The Owner may pursue all remedies
+   available under applicable law, including takedown requests (such as
+   DMCA notices) to hosting platforms.
+
+6. NO WARRANTY
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+   OR IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT. IN NO EVENT
+   SHALL THE OWNER BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY
+   ARISING FROM, OUT OF, OR IN CONNECTION WITH THE SOFTWARE OR ITS USE.
+
+7. PERMISSION REQUESTS
+   To request permission for any use not granted above, contact the Owner
+   through GitHub: https://github.com/cupp-capsclock
